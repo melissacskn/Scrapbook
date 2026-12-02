@@ -1,12 +1,4 @@
 # Scrapbook — digital junk journal (iPad + iPhone)
-<p align="center">
-  <img width="400" alt="Scrapbook on iPad" src="https://github.com/user-attachments/assets/d32a16d3-5b67-4a21-953d-16619a9693a4" />
-  <img width="400" alt="Scrapbook on iPad" src="https://github.com/user-attachments/assets/1a29f849-d294-4ddd-9448-21af63c5e42c" />
-</p>
-<p align="center">
-  <img width="400" alt="Scrapbook on iPad" src="https://github.com/user-attachments/assets/a2ee4cff-81ab-4f00-adbd-9a7cb769628d" />
-  <img width="225" alt="Scrapbook on iPad, portrait" src="https://github.com/user-attachments/assets/e03affec-80a1-481c-bfa9-22748ed2b644" />
-</p>
 
 A ring-bound planner you flip through and decorate with photos, handwriting
 and notes. React + TypeScript + Vite + Tailwind, Konva for the editor,
